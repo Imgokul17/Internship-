@@ -1,0 +1,126 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Task Upload - CourseHub</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 2rem;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+
+    h1 {
+      text-align: center;
+      color: #1a73e8;
+    }
+
+    .container {
+      max-width: 700px;
+      margin: auto;
+      background: white;
+      padding: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    label {
+      display: block;
+      margin-top: 1rem;
+      font-weight: bold;
+    }
+
+    input[type="text"],
+    textarea,
+    input[type="file"] {
+      width: 100%;
+      padding: 0.6rem;
+      margin-top: 0.5rem;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    button {
+      margin-top: 1.5rem;
+      padding: 0.75rem 1.5rem;
+      background-color: #1a73e8;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .task-list {
+      margin-top: 3rem;
+    }
+
+    .task-card {
+      background: #f1f1f1;
+      padding: 1rem;
+      margin-bottom: 1rem;
+      border-radius: 6px;
+    }
+
+    .task-card h3 {
+      margin: 0;
+      font-size: 1.1rem;
+    }
+
+    .task-card p {
+      margin: 0.3rem 0;
+    }
+
+    .task-card a {
+      color: #1a73e8;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Task Upload Page</h1>
+  <div class="container">
+    <form id="taskUploadForm">
+      <label for="title">Task Title</label>
+      <input type="text" id="title" name="title" placeholder="e.g. Assignment 1" required />
+
+      <label for="description">Task Description</label>
+      <textarea id="description" name="description" rows="4" placeholder="e.g. Completed unit 1 assignment" required></textarea>
+
+      <label for="file">Upload File (PDF/DOC)</label>
+      <input type="file" id="file" name="file" accept=".pdf,.doc,.docx" required />
+
+      <button type="submit">Submit Task</button>
+    </form>
+
+    <div class="task-list">
+      <h2>Submitted Tasks</h2>
+
+      <div class="task-card">
+        <h3>Assignment 1</h3>
+        <p><strong>Description:</strong> Completed Unit 1 Assignment</p>
+        <p><strong>Status:</strong> Submitted</p>
+        <a href="https://uploads.com/file1.pdf" target="_blank">View Submission</a>
+      </div>
+
+      <div class="task-card">
+        <h3>Quiz Task</h3>
+        <p><strong>Description:</strong> Uploaded quiz solutions</p>
+        <p><strong>Status:</strong> Submitted</p>
+        <a href="https://uploads.com/file2.pdf" target="_blank">View Submission</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("taskUploadForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      alert("Task submitted successfully (dummy)!"); // Simulating success
+    });
+  </script>
+</body>
+</html>
+
